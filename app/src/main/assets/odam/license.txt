@@ -1,0 +1,11 @@
+Model Information:
+* title:	Invisible Woman
+* source:	https://sketchfab.com/3d-models/invisible-woman-746266ab169743d79be44c09e9224f7f
+* author:	Crotolamo (https://sketchfab.com/Crotolamo)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Invisible Woman" (https://sketchfab.com/3d-models/invisible-woman-746266ab169743d79be44c09e9224f7f) by Crotolamo (https://sketchfab.com/Crotolamo) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

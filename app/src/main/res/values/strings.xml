@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Moshina Gentra</string>
+    <string name="menu_play">O\'ynash</string>
+    <string name="menu_dealership">Avtosalon</string>
+    <string name="menu_tuning">Tuning</string>
+    <string name="menu_multiplayer">Multiplayer</string>
+    <string name="menu_settings">Sozlamalar</string>
+    <string name="car_brand">CHEVROLET</string>
+    <string name="car_model">GENTRA 1.5 DOHC</string>
+    <string name="tab_paint">Rang</string>
+    <string name="tab_doors">Eshiklar</string>
+    <string name="tab_lights">Chiroqlar</string>
+    <string name="tab_motion">Harakat</string>
+    <string name="inspector_title">3D Model &amp; Litsenziya</string>
+    <string name="camera_preset_hero">3/4 Ko\'rinish</string>
+    <string name="camera_preset_front">Oldi</string>
+    <string name="camera_preset_side">Yoni</string>
+    <string name="camera_preset_rear">Orqasi</string>
+    <string name="camera_preset_top">Tepadan</string>
+    <string name="action_auto_orbit">Aylantirish</string>
+    <string name="action_reset_view">Qaytarish</string>
+    <string name="action_open_all_doors">Hammasini ochish</string>
+    <string name="action_close_all_doors">Hammasini yopish</string>
+    <string name="door_front_left">Chap old</string>
+    <string name="door_front_right">O\'ng old</string>
+    <string name="door_rear_left">Chap orqa</string>
+    <string name="door_rear_right">O\'ng orqa</string>
+    <string name="part_hood">Kapot</string>
+    <string name="part_trunk">Bagaj</string>
+    <string name="light_headlights">Faralar</string>
+    <string name="light_hazards">Avariyka</string>
+    <string name="light_brake">Tormoz</string>
+    <string name="light_dome">Salon</string>
+    <string name="drive_roll_wheels">G\'ildirak</string>
+    <string name="drive_stance_sport">Sport pasadka</string>
+    <string name="tint_label">Tonirovka</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Moshina Gentra",
+  "description": "Interactive 3D Chevrolet Gentra sedan showroom, part inspector, and customizer",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
